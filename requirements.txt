@@ -1,0 +1,43 @@
+# ===== Núcleo / LLM =====
+openai>=1.30.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+
+# ===== Voz =====
+faster-whisper>=1.0.2          # Speech-to-Text (offline, rápido)
+edge-tts>=6.1.12               # Text-to-Speech (vozes naturais PT-BR, grátis)
+sounddevice>=0.4.6             # captura de áudio do microfone
+soundfile>=0.12.1
+numpy>=1.26.0
+pygame>=2.5.2                  # reprodução de áudio TTS
+
+# ===== Wake word =====
+openwakeword>=0.6.0
+
+# ===== Memória =====
+chromadb>=0.5.0                # memória vetorial (aprendizado)
+
+# ===== Controle do PC (Fase 2) =====
+pyautogui>=0.9.54              # mouse, teclado, screenshot
+psutil>=5.9.8                  # listar/matar processos
+pillow>=10.3.0                 # imagens
+openpyxl>=3.1.2                # planilhas Excel locais
+pygetwindow>=0.0.9             # janelas (Windows/macOS)
+pyperclip>=1.8.2               # clipboard (digitar acentos)
+
+# ===== Integrações (Fase 4) =====
+requests>=2.31.0
+pywhatkit>=5.4                 # WhatsApp Web
+google-auth>=2.30.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.130.0
+playwright>=1.44.0
+beautifulsoup4>=4.12.3
+
+# ===== Visão (Fase 3) =====
+opencv-python>=4.10.0
+
+# ===== Utilidades =====
+rich>=13.7.0
+colorama>=0.4.6
